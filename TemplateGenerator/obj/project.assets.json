@@ -955,11 +955,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\_Work\\VSCode\\TemplateGenerator\\TemplateGenerator\\TemplateGenerator.csproj",
+      "projectUniqueName": "C:\\VSCode\\TemplateGenerator\\TemplateGenerator\\TemplateGenerator.csproj",
       "projectName": "TemplateGenerator",
-      "projectPath": "C:\\_Work\\VSCode\\TemplateGenerator\\TemplateGenerator\\TemplateGenerator.csproj",
+      "projectPath": "C:\\VSCode\\TemplateGenerator\\TemplateGenerator\\TemplateGenerator.csproj",
       "packagesPath": "C:\\Users\\Reshetov\\.nuget\\packages\\",
-      "outputPath": "C:\\_Work\\VSCode\\TemplateGenerator\\TemplateGenerator\\obj\\",
+      "outputPath": "C:\\VSCode\\TemplateGenerator\\TemplateGenerator\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Reshetov\\AppData\\Roaming\\NuGet\\NuGet.Config"

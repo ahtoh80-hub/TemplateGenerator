@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "glLYIn1yR+0=",
+  "dgSpecHash": "xEMlzDiy8bs=",
   "success": true,
-  "projectFilePath": "C:\\_Work\\VSCode\\TemplateGenerator\\TemplateGenerator\\TemplateGenerator.csproj",
+  "projectFilePath": "C:\\VSCode\\TemplateGenerator\\TemplateGenerator\\TemplateGenerator.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Reshetov\\.nuget\\packages\\epplus\\6.2.10\\epplus.6.2.10.nupkg.sha512",
     "C:\\Users\\Reshetov\\.nuget\\packages\\epplus.interfaces\\6.1.1\\epplus.interfaces.6.1.1.nupkg.sha512",
